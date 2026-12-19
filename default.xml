@@ -297,7 +297,7 @@
   <project name="android_device_oneplus_macanc" path="device/oneplus/macanc" remote="petal" revision="96bc1c6ea3316c253ab4004aca3d79695996034f" upstream="refs/heads/backup/pre-petalcells-20261217"/>
   <project name="android_device_oneplus_sm8850-common" path="device/oneplus/sm8850-common" remote="petal" revision="7f3a7b56f905e956390e99d64cf6422ec0082ade" upstream="petal-23.2" dest-branch="petal-23.2"/>
   <project name="android_frameworks_av" path="frameworks/av" remote="petal" revision="c4de2d75d1e7ebe335118813a3e87b328f1a3499" upstream="petal-23.2" dest-branch="petal-23.2" groups="pdk,sysui-studio"/>
-  <project name="android_frameworks_base" path="frameworks/base" remote="petal" revision="d80e4b4ffeab51d8f52fd9f588a2c4676c170a8b" upstream="refs/heads/backup/pre-petalcells-20261217" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
+  <project name="android_frameworks_base" path="frameworks/base" remote="petal" revision="851b5f762d9755840e66378edad162f8ffbf2def" upstream="refs/heads/backup/petalcells-v1-20261219" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
   <project name="android_frameworks_native" path="frameworks/native" remote="petal" revision="f56418a520c632a4ebafe3d9411d4596ff42ce48" upstream="petal-23.2" dest-branch="petal-23.2" groups="pdk"/>
   <project name="android_hardware_bridge" path="hardware/bridge" remote="petal" revision="bd546d20689c52572eafee8a18cb76e0955eaba9" upstream="petal-23.2" dest-branch="petal-23.2"/>
   <project name="android_hardware_dolby" path="hardware/dolby" remote="petal" revision="4ce450f4358b0ad77d788aa3f9a2fa2b31d3165a" upstream="petal-23.2" dest-branch="petal-23.2"/>
@@ -323,7 +323,7 @@
   <project name="android_packages_overlays_Lineage" path="packages/overlays/Lineage" remote="petal" revision="5080eadbff3b726ce4e05f3afb8a29a929fdf79b" upstream="petal-23.2" dest-branch="petal-23.2"/>
   <project name="android_system_sepolicy" path="system/sepolicy" remote="petal" revision="df1e9bf66d0bbf0a51bb810e1a63e07d78aa47e2" upstream="petal-23.2" dest-branch="petal-23.2" groups="pdk"/>
   <project name="android_vendor_lineage" path="vendor/lineage" remote="petal" revision="4cca6db32da1b1a74410fa6e694d54fb21e34886" upstream="petal-23.2" dest-branch="petal-23.2"/>
-  <project name="android_vendor_petal" path="vendor/petal" remote="petal" revision="b73470a1a4250db8b13b0134fd7404bb664dedf8" upstream="refs/heads/backup/pre-petalcells-20261217"/>
+  <project name="android_vendor_petal" path="vendor/petal" remote="petal" revision="063e8ca0f8b48227f54bd76a3a5688a0e2950934" upstream="refs/heads/backup/petalcells-v1-20261219"/>
   <project name="android_vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" remote="petal" revision="5c7bea10b2867c1d57e98afb113b6fa5670a25ef" upstream="petal-23.2" dest-branch="petal-23.2" groups="pakala-vendor,qcom"/>
   <project name="clo/le/platform/system/memory/libvmmem" path="system/memory/libvmmem" remote="codelinaro" revision="e7931707b2ad31595b55bbadce0d2e773caaed05" upstream="kernel.apps.lnx.4.0.r1-rel" dest-branch="kernel.apps.lnx.4.0.r1-rel"/>
   <project name="device/common" remote="aosp" revision="9e48dd8859c3eb6b911bcc9d1ce48a4278bd03f5" upstream="refs/tags/android-16.0.0_r4" dest-branch="refs/tags/android-16.0.0_r4" groups="pdk,pdk-cw-fs"/>
